@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'IBM Plex Sans', sans-serif;
+  color: #13202b;
+  transition: background-color 0.35s ease, color 0.35s ease;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(255, 186, 73, 0.24), transparent 32%),
+    radial-gradient(circle at 85% 10%, rgba(40, 167, 142, 0.2), transparent 30%),
+    radial-gradient(circle at 80% 85%, rgba(15, 118, 110, 0.2), transparent 28%),
+    linear-gradient(120deg, #f7f4ec 0%, #f1f6f5 100%);
+}
+
+.dark body {
+  color: #dbe7f4;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(13, 148, 136, 0.2), transparent 35%),
+    radial-gradient(circle at 80% 12%, rgba(59, 130, 246, 0.16), transparent 32%),
+    radial-gradient(circle at 78% 82%, rgba(168, 85, 247, 0.14), transparent 35%),
+    linear-gradient(120deg, #0a1522 0%, #132033 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.6s ease-out both;
+}
